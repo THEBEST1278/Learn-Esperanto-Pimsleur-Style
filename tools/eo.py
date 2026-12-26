@@ -3,7 +3,7 @@ import pathlib
 import re
 
 ROOT = pathlib.Path(__file__).resolve().parent.parent
-_L = 'A-Za-zĉĝĥĵŝŭĈĜĤĴŜŬńłżŃŁŻ'  # Esperanto, and the Polish letters of the respelling
+_L = 'A-Za-zĉĝĥĵŝŭĈĜĤĴŜŬńłżęćòŃŁŻĘĆÒ'  # Esperanto, and the Polish letters of the respelling
 LETTERS = _L + "'’\\-"  # letters, the apostrophe and the hyphen (app/lang.js: notLetters)
 WORD_RE = re.compile(f"[{_L}]+(?:-[{_L}]+)*")
 UNIT_RE = re.compile('[^\\s—–]+')
@@ -13,10 +13,31 @@ NAMES = set(re.findall(r"'([^']+)'", _names.group(1))) if _names else set()
 # There is no Esperanto voice, so two Polish ones read it, from a Polish spelling of each word. Polish has the same five
 # vowels and nearly all the consonants, and its strong syllable is the last but one, as in Esperanto.
 MAP = {'ĉ': 'cz', 'ĝ': 'dż', 'ĥ': 'ch', 'ĵ': 'ż', 'ŝ': 'sz', 'ŭ': 'ł', 'v': 'w'}
-# Short words the voices would spell out, take for an abbreviation or swallow.
-WORDS = {'kie': 'kiije', 'kien': 'kiijen', 'tie': 'tiije', 'tien': 'tiijen', 'kiu': 'kijju', 'kiun': 'kijjun', 'kiel': 'kijel',
-         'tiel': 'tijel', 'ses': 'sess', 'jes': 'ijess', 'nun': 'nuun', 'min': 'minn', 'ok': 'okk',
-         'n': 'no', 'j': 'jo', 'k': 'ko', 'ĵ': 'żo'}  # and the letters by their Esperanto names
+# Words the voices would spell out, swallow or read as English (bone, sub, mapo), each with the spelling that came
+# out best when several were tried on both voices.
+WORDS = {'aj': 'ajj', 'bone': 'bonę', 'brilis': 'brillis', 'caro': 'tsaro', 'celo': 'ceelo', 'certe': 'cert-e',
+         'dolor': 'dolorr', 'doloro': 'dolooro', 'domaĝe': 'domadżę', 'dua': 'duua', 'duono': 'duuono',
+         'ebl': 'eebl', 'eble': 'eblę', 'edzo': 'eddzo', 'eg': 'egg', 'estos': 'eestos', 'eterne': 'eternę',
+         'eŭ': 'eeł', 'eŭro': 'eełro', 'eŭropo': 'ełroopo', 'faris': 'faaris', 'faros': 'faaros', 'fine': 'finę',
+         'flug': 'fluug', 'flugilo': 'flugillo', 'foti': 'fotti', 'frue': 'fruę', 'ge': 'gę', 'geavoj': 'ge-awoj',
+         'glaci': 'glacyy', 'glavo': 'glavo', 'havi': 'hawwi', 'hejme': 'hejm-e', 'hejtado': 'chejtaado',
+         'hodiaŭ': 'hodijał', 'id': 'iid', 'ideo': 'ideeo', 'il': 'iill', 'ilo': 'iilo', 'ind': 'iind',
+         'ir': 'iir', 'iri': 'iiri', 'iru': 'iiru', 'is': 'iiss', 'it': 'iitt', 'j': 'jo', 'jam': 'jaam',
+         'jaron': 'jaaron', 'jes': 'ijess', 'jesuo': 'jesuuo', 'juna': 'junna', 'k': 'ko', 'kanti': 'kaanti',
+         'ke': 'kę', 'ki': 'kii', 'kie': 'kiije', 'kiel': 'kijel', 'kien': 'kiijen', 'kiu': 'kijju',
+         'kiun': 'kijjun', 'kor': 'koorr', 'koro': 'korro', 'kuir': 'kuuir', 'kun': 'kuunn', 'kvina': 'kwiina',
+         'laca': 'latsa', 'libroj': 'liibroj', 'londono': 'londoono', 'longa': 'lonnga', 'longe': 'longę',
+         'lunde': 'lunnde', 'malfrue': 'malfruę', 'malvarme': 'malwarmę', 'mapo': 'mappo', 'matena': 'matenna',
+         'mez': 'mezz', 'mezo': 'meezo', 'min': 'minn', 'mondo': 'monndo', 'mondon': 'monndon', 'monon': 'monnon',
+         'n': 'no', 'ne': 'nę', 'nomo': 'nommo', 'nun': 'nuun', 'oi': 'ooi', 'ok': 'okkk', 'ol': 'òl', 'on': 'oon',
+         'paco': 'patso', 'pilk': 'pillk', 'pilko': 'pillko', 'placo': 'platso', 'pli': 'plij', 'pomo': 'pommo',
+         'ponto': 'ponnto', 'pri': 'prij', 'rajto': 'rajtto', 'rapide': 'rapiide', 're': 'rę', 'ret': 'rett',
+         'reto': 'reeto', 'roso': 'rosso', 'rozo': 'rozzo', 'sakon': 'sakkon', 'salo': 'saalo', 'se': 'sę',
+         'selo': 'seelo', 'sendos': 'seendos', 'ses': 'sess', 'sub': 'suub', 'ti': 'tii', 'tie': 'tiije',
+         'tiel': 'tiijel', 'tien': 'tiijen', 'triono': 'trijonno', 'tro': 'trro', 'tuk': 'tuuk', 'tute': 'tut-e',
+         'u': 'uu', 'uj': 'uujj', 'ul': 'uull', 'us': 'uuss', 'venos': 'weenos', 'vere': 'wer-e',
+         'vespere': 'wesperę', 'vi': 'wij', 'vojo': 'wojjo', 'ĉe': 'czee', 'ĉiuj': 'czijujj', 'ĉu': 'ćzu',
+         'ĵ': 'żo', 'ŝia': 'szijja'}
 
 
 def respell(word):
@@ -33,8 +54,8 @@ def respell(word):
         before, after = w[max(0, i - 1):i], w[i + 1:i + 2]
         if c == 'i':
             hard = before in ('s', 'c', 'z')  # si, ci, zi are other sounds in Polish: sy, cy, zy
-            if after and after in 'aeiou':  # two syllables: ki-o, not kjo
-                out += 'yj' if hard else 'ii' if i == strong else 'ij'
+            if after and after in 'aeiou':  # two syllables: ki-o, not kjo (dij would be dżij)
+                out += 'yj' if hard else 'ii-' if before == 'd' and i == strong else 'ij'
             else:
                 out += 'y' if hard else 'i'
         elif c == 'n' and after == 'j':

@@ -49,3 +49,4 @@ These are the phrases the author is least sure of:
 | `espero`, `vojo`, `koro` (songs) | Zamenhof's texts, written from memory: checked against a printed edition? |
 | `psalmo` | Psalm 23:1–2, checked against the Londona Biblio? |
 | *h* and *ĥ*, *kv* | The Polish voices say *h* almost like *ĥ*, and *kv* almost like *kf*. A recording by a fluent speaker helps most here. |
+| Words that look English | The voices read about a hundred words as if they were English (*bone*, *sub*, *mapo*, *vi*). Each has its own spelling for them now, in `WORDS` in `tools/eo.py`. If you hear another one, add it there. |
