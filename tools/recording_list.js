@@ -1,4 +1,4 @@
-// Writes the lists of phrases for native speaker volunteers to record:
+// Writes the lists of phrases for fluent speaker volunteers to record:
 //   docs/recording-male.md    for a man (male forms)
 //   docs/recording-female.md  for a woman (female forms)
 // Each phrase has a file name. The volunteer saves each recording under that name (any audio format),

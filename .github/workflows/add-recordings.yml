@@ -1,4 +1,4 @@
-# Adds native speaker recordings to the app.
+# Adds fluent speaker recordings to the app.
 # Upload recordings (a .zip from record.html, or single files named <file name>.<ext>) to
 # recordings/male or recordings/female on main. This job converts them, adds them to the app,
 # updates the recording lists, bumps the version and removes the uploaded files.
@@ -28,7 +28,7 @@ jobs:
         run: |
           set -e
           BY=$(head -n 1 recordings/credit.txt 2>/dev/null | tr -d '\r')
-          BY=${BY:-native speaker}
+          BY=${BY:-fluent speaker}
           for voice in male female; do
             dir="recordings/$voice"
             [ -d "$dir" ] || continue
@@ -49,6 +49,6 @@ jobs:
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add -A
           git diff --cached --quiet && exit 0
-          git commit -m "Add native recordings"
+          git commit -m "Add fluent speaker recordings"
           git pull --rebase -q origin main
           git push

@@ -3,7 +3,7 @@
 //   CHANGES – Sounds › Word building: how Esperanto builds its words, one card for each pattern.
 //   SOUNDS  – the pairs for Listen › Tricky sounds: words one sound apart; KINDS, their labels.
 //   { key, title, note, words: [[Esperanto, pronunciation, meaning], ...] }   (pronunciation from app/lang.js)
-// Every word should be checked by a native speaker (docs/REVIEW.md).
+// Every word should be checked by a fluent speaker (docs/REVIEW.md).
 (function () {
   const R = th => (typeof window !== 'undefined' && window.LANG ? window.LANG.romanize(th) : require('./lang.js').romanize(th));
   const W = (th, en) => [th, R(th), en];

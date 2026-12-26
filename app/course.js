@@ -10,7 +10,7 @@
 //
 //   {man's form|woman's form}      said by the learner, in the voice they chose
 //
-// Every phrase needs checking by a native speaker before it is final: see docs/REVIEW.md.
+// Every phrase needs checking by a fluent speaker before it is final: see docs/REVIEW.md.
 
 (() => {
 // A note: English, with any Esperanto in [square brackets] said by the Esperanto voice.

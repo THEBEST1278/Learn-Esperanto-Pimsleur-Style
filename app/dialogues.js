@@ -4,7 +4,7 @@
 //   {m|f}  – the speaker's own form, by the voice that says the line; {>m|f} – the listener's form
 //   en: meaning, shown on screen and used as the role-play prompt for A's lines.
 //   rom: the pronunciation guide, from app/lang.js at the end of this file.
-// Every line needs checking by a native speaker: see docs/REVIEW.md.
+// Every line needs checking by a fluent speaker: see docs/REVIEW.md.
 (() => {
 const D = (who, th, en) => ({ who, th, en });
 const C = (scene, you, ...lines) => ({ scene, you, lines });

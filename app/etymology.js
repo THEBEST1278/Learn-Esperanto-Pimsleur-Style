@@ -4,7 +4,7 @@
 //          (guide: null, from app/lang.js at the end of this file)
 //   note:  optional; the story behind it, or other words built the same way
 // The keys are the words as they appear in the course, in small letters.
-// Every entry should be checked by a native speaker (docs/REVIEW.md).
+// Every entry should be checked by a fluent speaker (docs/REVIEW.md).
 window.ETYMOLOGY = {
   "esperanto": { en: "Esperanto", parts: [["esper", null, "to hope"], ["ant", null, "one who is doing it"], ["o", null, "(a thing)"]], note: "The pen name of its maker, Doctor Esperanto: the doctor who hopes." },
   "saluton": { en: "hello", parts: [["salut", null, "to greet"], ["o", null, "(a thing)"], ["n", null, "(what is wished)"]], note: "Short for: I wish you a greeting." },

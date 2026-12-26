@@ -10,7 +10,7 @@
 //   say     – what the English narrator says about it
 //   example – a phrase with it {th, en}
 //   spell   – the letters that spell it, to light them up in the example
-// Every example should be checked by a native speaker (docs/REVIEW.md).
+// Every example should be checked by a fluent speaker (docs/REVIEW.md).
 
 (() => {
   const S = (key, kind, th, name, sound, say, example, spell) => ({ id: 'L:' + key, th, name, kind, sound, say, example, spell: spell || [window.LANG.lower(th)] });

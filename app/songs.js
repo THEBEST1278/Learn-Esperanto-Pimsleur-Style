@@ -5,7 +5,7 @@
 //             the meaning lights up word by word. rom (pronunciation guide) comes from app/lang.js.
 //   words: key vocabulary, taught at the start of the song lesson (also added to Words as a unit)
 //   source, sourceLabel: where to hear it sung
-// node tools/check_course.js checks these too. Every line should be checked by a native speaker.
+// node tools/check_course.js checks these too. Every line should be checked by a fluent speaker.
 const yt = q => 'https://www.youtube.com/results?search_query=' + encodeURIComponent(q);
 window.SONGS = [
   {

@@ -5,7 +5,7 @@
 
 The deck has subdecks for the units (by level), the letters, the conversations, the new sentences and
 the word families (not the songs). A phrase makes two cards: English → the language, and the language
-→ English. A letter makes one card. Every card plays the phrase: a native speaker's recording where
+→ English. A letter makes one card. Every card plays the phrase: a fluent speaker's recording where
 there is one (audio/native), the computer voice everywhere else. Notes keep the same ids from one build
 to the next, so importing a newer deck updates the cards without losing anyone's progress.
 The GitHub workflow .github/workflows/anki.yml builds it and attaches it to the "anki" release.
@@ -49,7 +49,7 @@ media = {}
 
 
 def sound(voice, text):
-    """[sound:…] for a text in a voice: the native recording if there is one. Adds the file to the deck."""
+    """[sound:…] for a text in a voice: the fluent speaker's recording if there is one. Adds the file to the deck."""
     if not text or text not in AUDIO:
         return ''
     i = AUDIO[text]
