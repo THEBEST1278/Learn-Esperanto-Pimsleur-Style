@@ -1,6 +1,6 @@
 # Phrases to record: male voice
 
-For a man: these are the forms a man says. 0 of 1014 recorded so far.
+For a man: these are the forms a man says. 0 of 1029 recorded so far.
 
 How to record: a quiet room, phone about a hand's width from your mouth, normal everyday speed. Say each phrase once, the way you would in real life. Leave about half a second of silence before and after.
 
@@ -1209,3 +1209,23 @@ Save each recording with the **file name** shown (for example `1a2b3c4d5e.m4a`; 
 | `8afeebcfc9` | hodiaŭ | hoh-DEE-ow | name of aŭ (letter) |  |
 | `8b50f3cc48` | Eŭropo. | ehw-ROH-poh. | example for eŭ: Europe. |  |
 | `21aab516d6` | mia | MEE-ah | name of i-o, i-a (letter) |  |
+
+## Short texts
+
+| File name | Esperanto | Pronunciation | Meaning | Recorded |
+|---|---|---|---|---|
+| `5e930838c7` | hodiaŭ fermita | hoh-DEE-ow fer-MEE-tah | Signs in town: Closed today |  |
+| `9e52b5a924` | elirejo | eh-lee-REH-yoh | Signs in town: Exit |  |
+| `a4f70ed536` | necesejo | neh-tseh-SEH-yoh | Signs in town: Toilet |  |
+| `40b86d3404` | apoteko | ah-poh-TEH-koh | Signs in town: Pharmacy |  |
+| `9e104a4056` | saluton! mi bedaŭras, mi malfruas. | sah-LOO-tohn! mee beh-DOW-rahs, mee mahl-FROO-ahs. | A friend who's late: Hi! Sorry, I'm late. |  |
+| `28ab89d579` | multe pluvas. | MOOL-teh PLOO-vahs. | A friend who's late: It's raining a lot. |  |
+| `99210f59a8` | mi estas en la buso. | mee ES-tahs en lah BOO-soh. | A friend who's late: I'm on the bus. |  |
+| `ed58bc9484` | post dek minutoj mi estos en la kafejo. | pohst dek mee-NOO-toy mee ES-tohs en lah kah-FEH-yoh. | A friend who's late: I'll be at the café in ten minutes. |  |
+| `a272c4b711` | mi tre malsatas! ĝis! | mee treh mahl-SAH-tahs! jees! | A friend who's late: I'm very hungry! See you soon! |  |
+| `b0946b4b27` | iun tagon Elza iris al la bazaro. | EE-oon TAH-gohn EL-zah EE-rees ahl lah bah-ZAH-roh. | The lost wallet: One day Elza went to the market. |  |
+| `9f2378950b` | subite ŝi diris: "kie estas mia monujo?" | soo-BEE-teh shee DEE-rees: "KEE-eh ES-tahs MEE-ah moh-NOO-yoh?" | The lost wallet: Suddenly she said: “Where is my wallet?” |  |
+| `bddc336997` | ŝi tre maltrankvilis. | shee treh mahl-trahn-KVEE-lees. | The lost wallet: She was very worried. |  |
+| `68615caf55` | viro diris: "ĉu tio estas via monujo?" | VEE-roh DEE-rees: "choo TEE-oh ES-tahs VEE-ah moh-NOO-yoh?" | The lost wallet: A man said: “Is this your wallet?” |  |
+| `7ff9ccba60` | "jes! dankon!" diris Elza. | "yes! DAHN-kohn!" DEE-rees EL-zah. | The lost wallet: “Yes! Thank you!” said Elza. |  |
+| `5e68fbef0a` | fine ŝi estis feliĉa. "dank' al Dio!" | FEE-neh shee ES-tees feh-LEE-chah. "dahnk ahl DEE-oh!" | The lost wallet: In the end she was happy. “Thank God!” |  |

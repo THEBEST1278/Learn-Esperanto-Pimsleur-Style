@@ -1,6 +1,6 @@
 # Phrases to record: female voice
 
-For a woman: these are the forms a woman says. 0 of 1014 recorded so far.
+For a woman: these are the forms a woman says. 0 of 1046 recorded so far.
 
 How to record: a quiet room, phone about a hand's width from your mouth, normal everyday speed. Say each phrase once, the way you would in real life. Leave about half a second of silence before and after.
 
@@ -1209,3 +1209,40 @@ Save each recording with the **file name** shown (for example `1a2b3c4d5e.m4a`; 
 | `8afeebcfc9` | hodiaŭ | hoh-DEE-ow | name of aŭ (letter) |  |
 | `8b50f3cc48` | Eŭropo. | ehw-ROH-poh. | example for eŭ: Europe. |  |
 | `21aab516d6` | mia | MEE-ah | name of i-o, i-a (letter) |  |
+
+## Short texts
+
+| File name | Esperanto | Pronunciation | Meaning | Recorded |
+|---|---|---|---|---|
+| `5e930838c7` | hodiaŭ fermita | hoh-DEE-ow fer-MEE-tah | Signs in town: Closed today |  |
+| `9e52b5a924` | elirejo | eh-lee-REH-yoh | Signs in town: Exit |  |
+| `a4f70ed536` | necesejo | neh-tseh-SEH-yoh | Signs in town: Toilet |  |
+| `40b86d3404` | apoteko | ah-poh-TEH-koh | Signs in town: Pharmacy |  |
+| `7eecc558af` | saluton! mia nomo estas Klara. | sah-LOO-tohn! MEE-ah NOH-moh ES-tahs KLAH-rah. | Klara introduces herself: Hello! My name is Klara. |  |
+| `dafc095fcc` | mi loĝas en Parizo. | mee LOH-jahs en pah-REE-zoh. | Klara introduces herself: I live in Paris. |  |
+| `8da2b8a206` | mi havas tridek jarojn, kaj mi estas instruisto. | mee HAH-vahs TREE-dek YAH-royn, kigh mee ES-tahs eens-troo-EES-toh. | Klara introduces herself: I'm thirty, and I'm a teacher. |  |
+| `c15105cc1c` | mi estas edziĝinta, kaj mi havas du infanojn. | mee ES-tahs ed-zee-JEEN-tah, kigh mee HAH-vahs doo een-FAH-noyn. | Klara introduces herself: I'm married and I have two children. |  |
+| `31ade68d0d` | mi ŝatas muzikon. | mee SHAH-tahs moo-ZEE-kohn. | Klara introduces herself: I like music. |  |
+| `83c4f2cd7c` | iru al la bazaro, mi petas. | EE-roo ahl lah bah-ZAH-roh, mee PEH-tahs. | A shopping list: Please go to the market. |  |
+| `e6cae38585` | ni bezonas panon, lakton kaj ovojn. | nee beh-ZOH-nahs PAH-nohn, LAHK-tohn kigh OH-voyn. | A shopping list: We need bread, milk and eggs. |  |
+| `6019abe5c4` | kaj kilogramon da tomatoj. | kigh kee-loh-GRAH-mohn dah toh-MAH-toy. | A shopping list: And a kilo of tomatoes. |  |
+| `5c2d0e0826` | ne aĉetu fiŝon: ĝi estas tro multekosta. | neh ah-CHEH-too FEE-shohn: jee ES-tahs troh mool-teh-KOHS-tah. | A shopping list: Don't buy fish: it's too expensive. |  |
+| `c21319c53f` | dankon! ĝis vespere. | DAHN-kohn! jees ves-PEH-reh. | A shopping list: Thank you! See you this evening. |  |
+| `a3319dacd6` | saluton! nun mi estas en Romo. | sah-LOO-tohn! noon mee ES-tahs en ROH-moh. | A message from Rome: Hi! I'm in Rome now. |  |
+| `157059ad1b` | mi estas ĉi tie la unuan fojon, kaj estas tre bele. | mee ES-tahs chee TEE-eh lah oo-NOO-ahn FOH-yohn, kigh ES-tahs treh BEH-leh. | A message from Rome: This is my first time here, and it's very beautiful. |  |
+| `96fa9a3c1d` | hieraŭ mi iris al la muzeo. | hee-EH-row mee EE-rees ahl lah moo-ZEH-oh. | A message from Rome: Yesterday I went to the museum. |  |
+| `f32eb17826` | la manĝaĵo estas tre bongusta, kaj ĝi estas malmultekosta. | lah mahn-JAH-zhoh ES-tahs treh bohn-GOOS-tah, kigh jee ES-tahs mahl-mool-teh-KOHS-tah. | A message from Rome: The food is very good, and it's cheap. |  |
+| `971e8eb1af` | morgaŭ pluvos, tial mi restos en la hotelo. | MOHR-gow PLOO-vohs, TEE-ahl mee RES-tohs en lah hoh-TEH-loh. | A message from Rome: Tomorrow it will rain, so I'm staying at the hotel. |  |
+| `d83c5d069f` | vi mankas al mi! | vee MAHN-kahs ahl mee! | A message from Rome: I miss you! |  |
+| `e04d0d5379` | saluton, mia kara! kiel vi fartas hodiaŭ? | sah-LOO-tohn, MEE-ah KAH-rah! KEE-el vee FAHR-tahs hoh-DEE-ow? | A message from Grandma: Hello, my dear! How are you today? |  |
+| `374fbc7c4c` | via patrino diras, ke vi havas febron. | VEE-ah pah-TREE-noh DEE-rahs, keh vee HAH-vahs FEH-brohn. | A message from Grandma: Your mum says you have a fever. |  |
+| `161f761e88` | trinku teon kaj dormu multe. | TREEN-koo TEH-ohn kigh DOHR-moo MOOL-teh. | A message from Grandma: Drink tea and sleep a lot. |  |
+| `ad742d2816` | ne iru al la laboro morgaŭ. | neh EE-roo ahl lah lah-BOH-roh MOHR-gow. | A message from Grandma: Don't go to work tomorrow. |  |
+| `e62983c601` | mi preĝas por vi. | mee PREH-jahs pohr vee. | A message from Grandma: I'm praying for you. |  |
+| `a8b7f87cc7` | resaniĝu baldaŭ! Dio benu vin! | reh-sah-NEE-joo BAHL-dow! DEE-oh BEH-noo veen! | A message from Grandma: Get well soon. God bless you! |  |
+| `b0946b4b27` | iun tagon Elza iris al la bazaro. | EE-oon TAH-gohn EL-zah EE-rees ahl lah bah-ZAH-roh. | The lost wallet: One day Elza went to the market. |  |
+| `9f2378950b` | subite ŝi diris: "kie estas mia monujo?" | soo-BEE-teh shee DEE-rees: "KEE-eh ES-tahs MEE-ah moh-NOO-yoh?" | The lost wallet: Suddenly she said: “Where is my wallet?” |  |
+| `bddc336997` | ŝi tre maltrankvilis. | shee treh mahl-trahn-KVEE-lees. | The lost wallet: She was very worried. |  |
+| `68615caf55` | viro diris: "ĉu tio estas via monujo?" | VEE-roh DEE-rees: "choo TEE-oh ES-tahs VEE-ah moh-NOO-yoh?" | The lost wallet: A man said: “Is this your wallet?” |  |
+| `7ff9ccba60` | "jes! dankon!" diris Elza. | "yes! DAHN-kohn!" DEE-rees EL-zah. | The lost wallet: “Yes! Thank you!” said Elza. |  |
+| `5e68fbef0a` | fine ŝi estis feliĉa. "dank' al Dio!" | FEE-neh shee ES-tees feh-LEE-chah. "dahnk ahl DEE-oh!" | The lost wallet: In the end she was happy. “Thank God!” |  |

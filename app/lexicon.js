@@ -921,3 +921,21 @@ return {
   "ŝuojn": L("shoes (object)", ["shoe", "shoes"]),
 };
 })();
+
+// Words of the short texts (texts.js).
+Object.assign(window.LEXICON, {
+  "kafejo": { en: "a café", match: ["café"] },
+  "panon": { en: "bread (as the object)", match: ["bread"] },
+  "lakton": { en: "milk (as the object)", match: ["milk"] },
+  "ovojn": { en: "eggs (as the object)", match: ["eggs"] },
+  "aĉetu": { en: "buy!", match: ["buy"] },
+  "Romo": { en: "Rome", match: ["rome"] },
+  "manĝaĵo": { en: "food", match: ["food"] },
+  "kara": { en: "dear", match: ["dear"] },
+  "trinku": { en: "drink!", match: ["drink"] },
+  "dormu": { en: "sleep!", match: ["sleep"] },
+  "diris": { en: "said", match: ["said"] },
+  "monujo": { en: "a wallet", match: ["wallet"] },
+  "maltrankvilis": { en: "was worried", match: ["was", "worried"] },
+  "viro": { en: "a man", match: ["a man"] },
+});
